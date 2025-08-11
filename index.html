@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .start {
+            height: 400px;
+            width: 400px;
+            background-color: black;
+            margin: 10px;
+            padding: auto;
+        }
+
+        .hi {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(porsche.png);
+            height: 100dvh;
+        }
+
+        .login {
+            color: black;
+            text-align: center;
+        }
+
+        .start {
+            width: 400px;
+            height: 360px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.5),
+                inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 0 20px 10px rgba(255, 255, 255, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .input {
+            margin: 10px;
+            padding: 5px;
+            width: 350px;
+            border-radius: 15px;
+            border: 2px solid black;
+            font-size: 20px;
+        }
+
+        .start::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg,
+                    transparent,
+                    rgba(255, 255, 255, 0.8),
+                    transparent);
+        }
+
+        .start::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 1px;
+            height: 100%;
+            background: linear-gradient(180deg,
+                    rgba(255, 255, 255, 0.8),
+                    transparent,
+                    rgba(255, 255, 255, 0.3));
+        }
+
+        .button {
+            border: 2px solid green;
+            border-radius: 20px;
+            background-color: green;
+            font-size: 15px;
+            cursor: pointer;
+        
+        }
+
+        .button-grp {
+            display: flex;
+            justify-content:space-evenly;
+            padding: 10px;
+        }
+
+        .text{
+            text-align: center;
+            font-size: 20px;
+        }
+        .labell{
+            margin: 15px;
+            font-size: 20px;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="hi">
+        <div class="start">
+
+            <div class="login">
+                <h1><u>SIGN IN</u></h1>
+            </div>
+
+            <div class="put">
+                <form>
+                    <label class="labell" for="email">Email address</label>
+                    <input class="input" type="text" name="username" id="username" placeholder="Enter you email">
+                    <label class="labell" for="password">Password</label>
+                    <input class="input" type="text" name="password" id="password" placeholder="Enter Password">
+                </form>
+            </div>
+            <div class="text">
+                <p>Not Registered?Sign up!!</p>
+            </div>
+
+            <div class="button-grp">
+                <form>
+                    <button class="button" type="submit">Submit</button>
+                    <button class="button" type="button">Sign Up</button>
+                </form>
+            </div>
+
+
+
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>
